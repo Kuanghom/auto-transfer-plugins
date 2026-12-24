@@ -1,0 +1,15 @@
+{
+  "title_prefix_suffix": {
+    "name": "标题前后缀",
+    "version": "1.0.0",
+    "author": "Kuanghom",
+    "description": "在发布到目标站的标题前 / 后追加自定义文本（如 [转载] 前缀或 -AutoTransfer 后缀），支持按目标站限定。",
+    "labels": "元数据",
+    "icon": "plugins.v3/title_prefix_suffix/icon.svg",
+    "homepage": "https://github.com/Kuanghom/auto-transfer-plugins",
+    "path": "plugins.v3/title_prefix_suffix",
+    "history": {
+      "v1.0.0": "首个示例版本：支持标题前后缀与目标站限定"
+    }
+  }
+}
